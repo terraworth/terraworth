@@ -15,6 +15,8 @@ and i hope u find what ur looking for!
 
 ![main](https://i.imgur.com/UeSndQN.png)
 
+[rentry](https://rentry.co/cogerra)
+
 ![div](https://i.postimg.cc/y6nb3Qgm/IMG_0765.png)
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Macondo&size=30&duration=1000&pause=1000&color=db1a1a&center=true&multiline=true&width=435&height=79&lines=Let+justice+be+done,;though+the+world+may+perish." alt="Typing SVG" /></a>
