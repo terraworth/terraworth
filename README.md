@@ -1,10 +1,11 @@
 
 
 <!--
-hiii i like craftee!
-im also @rblxbedwars and @illseeyouinhell 
-follow me maybe?
-and i hope u find what ur looking for!
+
+hi im zix and your reading my code
+take whatever you want just not the images
+check my main out at @magicalprincess
+
 -->
 <div align="center">
 
@@ -15,7 +16,24 @@ and i hope u find what ur looking for!
 
 ![main](https://i.imgur.com/UeSndQN.png)
 
+</p>
+
+<details> 
+  
+ <summary> read this, word bombers </summary>
+
+` im a minor. dont make weird jokes about me `
+
+` learning day by day `
+
+` i love the pals  `
+
+` dni ai pfps & problematic fandoms  `
+
+</details>
+
 [rentry](https://rentry.co/cogerra)
+
 
 ![div](https://i.postimg.cc/y6nb3Qgm/IMG_0765.png)
 
