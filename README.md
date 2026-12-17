@@ -26,7 +26,7 @@ check my main out at @magicalprincess
 
 ` learning day by day `
 
-` i love the pals  `
+` i block freely  `
 
 ` dni ai pfps & problematic fandoms  `
 
